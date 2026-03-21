@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+# my revision
+mcu/Output
+mcu/Projects/MDK-ARM
+!mcu/Projects/MDK-ARM/jpeg_test.uvoptx
+!mcu/Projects/MDK-ARM/jpeg_test.uvprojx
